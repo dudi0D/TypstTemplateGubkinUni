@@ -50,6 +50,20 @@ cd TypstTemplate
 #let teachers = ("Иванова Лада Петровна", "")
 ```
 
+### 🐳 Using Docker
+
+You can easily build and compile your report using [Docker](https://www.docker.com/) without installing Typst locally.
+
+
+
+#### Compile `main.typ` file (Windows example)
+
+```bash
+docker run --rm -v "${PWD}:/work"  -v "C:\Windows\Fonts:/fonts:ro" -e TYPST_FONT_PATHS=/fonts ghcr.io/typst/typst:latest compile /work/main.typ /work/out.pdf
+```
+
+This will compile `main.typ` to `out.pdf` in your project folder.
+
 ### ✍️ Write your report in `main.typ`
 Typst [documentation](https://typst.app/docs)
 ### 📄 Compile the document
