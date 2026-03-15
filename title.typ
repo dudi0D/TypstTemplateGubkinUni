@@ -3,7 +3,7 @@
 #let lab_topic = "Управление пользователями и правами доступа в ОС Linux"
 #let student_group = "АС-24-05"
 #let student_name = "Иванов Иван Иванович"
-#let teacher_name = "ст. пр. кафедры Кафедра Соколов Пётр Петрович"
+#let teachers = ("Петров Петр Петрович", "Сидоров Сидор Сидорович")
 #set page(
   paper: "a4",
   margin: (
@@ -35,15 +35,16 @@
 
 #set align(left)
 #v(4em)
-#pad(left: 70%)[
+#pad(left: 68%)[
   #set par(first-line-indent: 0pt)
   *Группа:* #student_group
 
   *Выполнил:* \ #student_name
 
-  *Преподаватель:*  \ #teacher_name
+  *Преподаватель:*  \
+  #for teacher in teachers [
+    #teacher \ ]
 ]
-
 #set align(center + bottom)
 Москва 2026 г.
 #pagebreak()
