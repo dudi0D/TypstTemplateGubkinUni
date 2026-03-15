@@ -43,7 +43,7 @@ cd TypstTemplate
 #let lab_topic = "Управление пользователями и правами доступа в ОС Linux"
 #let student_group = "АС-24-05"
 #let student_name = "Иванов Иван Иванович"
-#let teacher_name = "Соколов Пётр Петрович"
+#let teachers = ("Петров Петр Петрович", "Сидоров Сидор Сидорович")
 ```
 
 ### ✍️ Write your report in `main.typ`
