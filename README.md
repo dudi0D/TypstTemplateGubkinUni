@@ -45,6 +45,10 @@ cd TypstTemplate
 #let student_name = "Иванов Иван Иванович"
 #let teachers = ("Петров Петр Петрович", "Сидоров Сидор Сидорович")
 ```
+### ⚠️ Be aware of the minimum form of teachers list ⚠️
+```typst
+#let teachers = ("Иванова Лада Петровна", "")
+```
 
 ### ✍️ Write your report in `main.typ`
 Typst [documentation](https://typst.app/docs)
