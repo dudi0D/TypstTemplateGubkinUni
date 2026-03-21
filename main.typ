@@ -19,6 +19,8 @@
 #show figure.where(
   kind: table
 ): set figure.caption(position: top) // table caption settings
+#show figure.where(kind: raw): set figure(supplement: [Рис.])
+// code caption settings
 #set page(numbering: "1") // page numbering settings
 #set image(width: 14cm) // image width settings
 #show raw.where(block: true): it => {
